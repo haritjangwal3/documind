@@ -1,0 +1,61 @@
+# === .NET ===
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Ll]og/
+[Ll]ogs/
+out/
+publish/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.pubxml
+*.pubxml.user
+.vs/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# === Node / Vite ===
+node_modules/
+dist/
+dist-ssr/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files - local/secret overrides only; tracked defaults (e.g. .env.development) are NOT ignored
+.env
+.env.local
+.env.*.local
+
+# === IDE ===
+.idea/
+*.sln.iml
+.vscode/*
+!.vscode/extensions.json
+
+# === OS ===
+.DS_Store
+Thumbs.db
+Desktop.ini

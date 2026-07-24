@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DocuMind.Api/DocuMind.Api.csproj" />
+    <Project Path="src/DocuMind.Application/DocuMind.Application.csproj" />
+    <Project Path="src/DocuMind.Domain/DocuMind.Domain.csproj" />
+    <Project Path="src/DocuMind.Infrastructure/DocuMind.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DocuMind.Api.Tests/DocuMind.Api.Tests.csproj" />
+    <Project Path="tests/DocuMind.Application.Tests/DocuMind.Application.Tests.csproj" />
+    <Project Path="tests/DocuMind.Domain.Tests/DocuMind.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
